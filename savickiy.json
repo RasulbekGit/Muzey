@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": 366,
+    "title": "Ангка-кала",
+    "artistDisplayName": "Игорь Савицкий",
+    "medium": "картон, масло",
+    "dimensions": "80 × 100 см",
+    "objectURL": "http://nukus.open-museum.net/exhibit/get/366/",
+    "objectDate": "1957",
+    "primaryImage": "http://nukus.open-museum.net/i/gallery/normal/xjappiidpe521pkghcelcsey9kqtgbq9.jpg",
+    "primaryImageSmall": "http://nukus.open-museum.net/i/gallery/normal/xjappiidpe521pkghcelcsey9kqtgbq9.jpg",
+    "repository": "Государственный музей искусств Узбекистана им. И.В. Савицкого, Нукус",
+    "department": "Живопись XX века",
+    "creditLine": "Les Survivants des Sables Rouges. P.199"
+  },
+  {
+    "objectID": 834,
+    "title": "В полдень у Кой-Крылгана",
+    "artistDisplayName": "Игорь Савицкий",
+    "medium": "холст, картон, масло",
+    "dimensions": "70 × 90 см",
+    "objectURL": "http://nukus.open-museum.net/exhibit/get/834/",
+    "objectDate": "1956",
+    "primaryImage": "http://nukus.open-museum.net/i/gallery/normal/ka7zltl2aznh1441w55yj1ij6byv9ygl.jpg",
+    "primaryImageSmall": "http://nukus.open-museum.net/i/gallery/normal/ka7zltl2aznh1441w55yj1ij6byv9ygl.jpg",
+    "repository": "Государственный музей искусств Узбекистана им. И.В. Савицкого, Нукус",
+    "department": "Русский авангард",
+    "creditLine": "фотография С.Горшениной, 30.11.2017, Нукусский музей"
+  }
+]
